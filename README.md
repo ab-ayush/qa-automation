@@ -1,5 +1,7 @@
 # QA Automation Project
 
+![Tests](https://github.com/ab-ayush/qa-automation/actions/workflows/test.yml/badge.svg)
+
 Automated tests built while learning QA automation with Python.
 
 ## What's inside
